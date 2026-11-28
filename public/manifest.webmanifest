@@ -1,0 +1,11 @@
+{
+  "name": "ПУЛЬТ — личная система управления",
+  "short_name": "ПУЛЬТ",
+  "description": "Проекты, задачи, мероприятия и финансы в одном месте",
+  "start_url": "/Pult/",
+  "scope": "/Pult/",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "icons": []
+}
