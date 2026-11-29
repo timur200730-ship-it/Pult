@@ -1,4 +1,4 @@
-const CACHE = "pult-shell-v2";
+const CACHE = "pult-shell-v3";
 const BASE = "/Pult/";
 const ASSETS = [BASE, BASE + "index.html", BASE + "manifest.webmanifest"];
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS))));
